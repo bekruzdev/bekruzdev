@@ -1,29 +1,52 @@
-# Hi, I'm Bekruz 
+# Hey, I'm Behruzbek!
 
-### Frontend Developer
+### 💻 Frontend Developer
 
-I'm passionate about building modern and responsive web applications.
+I'm a frontend developer passionate about building modern, responsive, and user-friendly web applications.
 
-### 🛠️ Technologies & Skills
+---
 
-- HTML5
-- CSS3
-- JavaScript
-- React
-- TypeScript (Learning)
-- Next.js (Learning)
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" />
+</p>
 
 ### 📚 Currently Learning
 
-- Advanced JavaScript
-- React
-- TypeScript
-- Next.js
+<p>
+  <img src="https://skillicons.dev/icons?i=typescript,nextjs" />
+</p>
+
+- Improving my JavaScript skills
+- Learning advanced React concepts
+- Exploring TypeScript and Next.js
+
+---
 
 ### 🚀 My Projects
 
-Check out my repositories below!
+Check out my repositories:
 
-### 📍 Location
+- [My GitHub Repositories](https://github.com/bekruzdev?tab=repositories)
 
-Tashkent, Uzbekistan
+---
+
+### 📊 GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=bekruzdev&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekruzdev&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+---
+
+### 📫 Connect with me
+
+- GitHub: [@bekruzdev](https://github.com/bekruzdev)
+
+---
+
+📍 Tashkent, Uzbekistan
+
+⭐ Thanks for visiting my profile!
